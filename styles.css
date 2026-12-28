@@ -51,6 +51,8 @@
  .dropdown:not(.open) .drop-menu{display:none}
  .dropdown.open .drop-menu{display:block;position:static;width:min(100%,420px);min-width:0;max-width:100%;max-height:min(55vh,430px);overflow-y:auto;margin-top:8px;box-shadow:0 10px 24px rgba(32,50,39,.08)}
  .drop-trigger{min-height:40px}
+ .dropdown.open{flex-basis:100%;width:100%}
+ .dropdown.open .drop-menu{width:100%}
  .symposium-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:620px){
