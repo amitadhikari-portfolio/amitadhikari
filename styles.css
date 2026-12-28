@@ -62,3 +62,38 @@
  .symposium-figure img{height:220px}
  .diploma-emblem{width:76px;height:76px;font-size:15px}
 }
+
+
+/* Dedicated interests page, navigation tabs and image controls */
+.nav-links>a{display:inline-flex;align-items:center;justify-content:center;min-height:39px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);box-shadow:0 2px 7px rgba(32,50,39,.035);transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.nav-links>a:hover,.nav-links>a[aria-current="page"],body[data-page="likes"] .nav-links>a[href="likes.html"]{background:var(--blue2);border-color:#bdd5f0;color:var(--blue);text-decoration:none}
+.drop-trigger{min-height:39px!important;padding:7px 12px!important;white-space:nowrap;display:inline-flex!important;align-items:center!important;justify-content:center!important;flex-direction:row!important;gap:9px!important;vertical-align:middle}
+.drop-trigger .drop-chevron{margin:0!important;flex:0 0 21px;display:inline-grid!important;place-items:center}
+.likes-section{padding-top:12px}
+.likes-list{max-width:900px;margin:0 auto}
+.like-item{padding:27px 0;border-bottom:1px solid var(--line)}
+.like-item:first-child{padding-top:0}
+.like-item:last-child{border-bottom:0}
+.like-item h2{margin:0;font:600 clamp(22px,3vw,29px)/1.35 var(--serif);color:var(--ink)}
+.like-item p{max-width:760px;margin:10px 0 0;color:var(--muted);font-size:14px}
+.like-item h2 a{color:inherit}
+.like-item h2 a:hover{color:var(--blue);text-decoration:none}
+.photo-reveal{margin-top:13px}
+.photo-reveal summary{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 14px;border:1px solid #b9d4f2;border-radius:999px;background:#f3f8ff;color:var(--blue);font-size:12px;font-weight:700;cursor:pointer;list-style:none}
+.photo-reveal summary::-webkit-details-marker{display:none}
+.photo-reveal summary:before{content:"＋";margin-right:7px;font-size:14px}
+.photo-reveal[open] summary:before{content:"−"}
+.photo-reveal img{display:block;width:min(100%,680px);max-height:430px;object-fit:contain;margin-top:14px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.experience-photo{margin:20px 0 0}
+.experience-photo img{display:block;width:100%;max-height:390px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.experience-photo figcaption{margin-top:7px;color:var(--muted);font-size:11px}
+.informea-logo{object-fit:contain;background:#fff;padding:8px}
+.social-mark.gmail{background:transparent!important;border:0!important;padding:0!important}
+.social-mark.gmail svg{width:28px;height:28px}
+.footer-socials a.gmail{background:#fff}
+.footer-socials a.gmail svg{width:23px;height:23px}
+@media(max-width:850px){
+ .nav-links>a,.drop-trigger{font-size:12px}
+ .dropdown.open{flex-basis:100%;width:100%}
+ .dropdown.open .drop-menu{width:100%}
+}
