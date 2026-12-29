@@ -15,7 +15,16 @@ window.CERTIFICATE_CATEGORIES = [
         "title": "Poster Presentation: Planetary Health and Climate Resilience: Integrating Health, Ecology and Adaptation — SPMIER-2026, IIMT University",
         "description": "Delivered a scientific poster presentation at the SPMIER-2026 international conference in Meerut, exploring the intersections of human health, ecology, and climate adaptation. Synthesized multidisciplinary strategies for strengthening ecological and public health resilience against climate stressors.",
         "file": "SPMIER 2026 Poster Presentation - IIMT.jpg.png"
+      },
+      {
+        "title": "Appreciation Certificate — International Symposium on Regenerative Agriculture",
+        "description": "Invited symposium contribution on carbon-input pathways, soil depth and carbon persistence under regenerative agriculture. Organised by the Centre for Responsible Business (CRB) and Solidaridad, with co-funding from the European Union.",
+        "file": "Regenerative Agriculture Appreciation Certificate.png"
       }
+    ],
+    "folders": [
+      "certificates",
+      "addition 1.1"
     ]
   },
   {
@@ -44,7 +53,16 @@ window.CERTIFICATE_CATEGORIES = [
         "title": "National Student Paryavaran Competition (NSPC 2026 – Gold) — Ministry of Education",
         "description": "Achieved Gold (Parijat) tier recognition in the Undergraduate & Postgraduate category of the national environmental competition. Assessed on environmental literacy, climate resilience, and sustainable development principles.",
         "file": "NSPC 2026 Gold - MoE.jpg.png"
+      },
+      {
+        "title": "IEG Certificate",
+        "description": "Additional certificate uploaded under the original IEG filename.",
+        "file": "IEG_Certificate.pdf"
       }
+    ],
+    "folders": [
+      "certificates/Additional Certificates",
+      "addition 1.1"
     ]
   },
   {
@@ -360,6 +378,50 @@ window.CERTIFICATE_CATEGORIES = [
         "title": "Nature-Based Solutions for Sustainable Development — UNDP Learning for Nature",
         "description": "Completed the UNDP Learning for Nature micro-course exploring how ecosystem protection, restoration, and sustainable management address pressing societal challenges. Examined practical pathways for leveraging nature-based solutions to strengthen climate resilience and sustainable development.",
         "file": "Nature-based Solutions - UNDP.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "mea",
+    "title": "Multilateral Environmental Agreements (InforMEA)",
+    "short": "International conventions and environmental agreements",
+    "folder": "addition 1.1",
+    "intro": "Course certificates relating to major multilateral environmental agreements, conventions and treaty institutions, completed through InforMEA.",
+    "items": [
+      {
+        "title": "Introduction to the Convention on Biological Diversity (CBD) — InforMEA",
+        "description": "Course completion certificate relating to the Convention on Biological Diversity and the international framework for biodiversity conservation.",
+        "file": "CBD Intro_NEW_Certificate of Completion.pdf"
+      },
+      {
+        "title": "Introduction to the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) — InforMEA",
+        "description": "Course completion certificate relating to CITES and the international regulatory framework for trade in endangered wild fauna and flora.",
+        "file": "CITES_Certificate of Completion.pdf"
+      },
+      {
+        "title": "National Focal Points — Convention on Migratory Species (CMS) — InforMEA",
+        "description": "Course completion certificate covering National Focal Points under the Convention on the Conservation of Migratory Species of Wild Animals.",
+        "file": "CMS-NEW - National Focal Points NEW_1_Certificate of completion.pdf"
+      },
+      {
+        "title": "Introduction to the International Plant Protection Convention (IPPC) — InforMEA",
+        "description": "Course completion certificate relating to the International Plant Protection Convention and international cooperation on plant health.",
+        "file": "IPPC_NEW_Certificate of completion.pdf"
+      },
+      {
+        "title": "Introduction to the International Treaty on Plant Genetic Resources for Food and Agriculture (Plant Treaty) — InforMEA",
+        "description": "Course completion certificate relating to the international treaty framework for the conservation and sustainable use of plant genetic resources for food and agriculture.",
+        "file": "Plant Treaty Intro_NEW_Certificate English.pdf"
+      },
+      {
+        "title": "Introduction to the Ramsar Convention on Wetlands — InforMEA",
+        "description": "Course completion certificate relating to the Ramsar Convention and the conservation and wise use of wetlands.",
+        "file": "Ramsar_new20_10_22_Certificate of completion.pdf"
+      },
+      {
+        "title": "Introduction to the World Heritage Convention (WHC) — InforMEA",
+        "description": "Course completion certificate relating to the World Heritage Convention and international cooperation for the protection of natural and cultural heritage.",
+        "file": "WHC Intro_NEW _Certificate of Completion.pdf"
       }
     ]
   }
