@@ -100,7 +100,7 @@
     const cats=window.CERTIFICATE_CATEGORIES||[];
     cats.forEach(cat=>cat.items.forEach(item=>{
       const folders=cat.folders||[cat.folder];
-      item.paths=folders.map(f=>makePath(f,item.file));
+      item.paths=item.path?[item.path]:folders.map(f=>makePath(f,item.file));
       (item.alternates||[]).forEach(file=>folders.forEach(f=>item.paths.push(makePath(f,file))));
     }));
   }

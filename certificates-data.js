@@ -58,6 +58,12 @@ window.CERTIFICATE_CATEGORIES = [
         "title": "IEG Certificate",
         "description": "Additional certificate uploaded under the original IEG filename.",
         "file": "IEG_Certificate.pdf"
+      },
+      {
+        "title": "IHR Certificate",
+        "description": "Certificate retained under the filename IHR_Certificate.pdf. The acronym and programme title are not expanded without confirmation from the document.",
+        "file": "IHR_Certificate.pdf",
+        "path": "addition 1.2/IHR_Certificate.pdf"
       }
     ],
     "folders": [
@@ -345,6 +351,12 @@ window.CERTIFICATE_CATEGORIES = [
         "title": "Hyperspectral Data for Land and Coastal Systems — NASA Applied Remote Sensing Training (ARSET)",
         "description": "Completed the NASA ARSET training focused on processing and analyzing high-spectral-resolution imagery for terrestrial and coastal ecosystems. Explored hyperspectral remote sensing applications for vegetation characterization, water quality monitoring, and habitat assessment.",
         "file": "Hyperspectral Data - NASA.pdf"
+      },
+      {
+        "title": "ISRO Certificate — Remote Sensing & Earth Observation",
+        "description": "ISRO-issued certificate grouped with remote sensing and geospatial credentials, as requested. The exact training title is not expanded because it is not available in the filename.",
+        "file": "ISRO.pdf",
+        "path": "addition 1.2/ISRO.pdf"
       }
     ]
   },
@@ -383,10 +395,10 @@ window.CERTIFICATE_CATEGORIES = [
   },
   {
     "slug": "mea",
-    "title": "Multilateral Environmental Agreements (InforMEA)",
-    "short": "International conventions and environmental agreements",
+    "title": "International Environmental Law, MEAs & Compliance",
+    "short": "Environmental treaties, conventions and compliance",
     "folder": "addition 1.1",
-    "intro": "Course certificates relating to major multilateral environmental agreements, conventions and treaty institutions, completed through InforMEA.",
+    "intro": "Learning focused on multilateral environmental agreements, treaty institutions and environmental compliance.",
     "items": [
       {
         "title": "Introduction to the Convention on Biological Diversity (CBD) — InforMEA",
@@ -422,41 +434,27 @@ window.CERTIFICATE_CATEGORIES = [
         "title": "Introduction to the World Heritage Convention (WHC) — InforMEA",
         "description": "Course completion certificate relating to the World Heritage Convention and international cooperation for the protection of natural and cultural heritage.",
         "file": "WHC Intro_NEW _Certificate of Completion.pdf"
-      }
-    ]
-  }
-,
-  {
-    "slug": "additional-credentials-2",
-    "title": "Additional Environmental & Technical Credentials",
-    "short": "Additional environmental and technical credentials",
-    "folder": "addition 1.2",
-    "intro": "Additional credentials recently organised in the repository. Entries retain conservative descriptions where the original programme details are not explicit in the file name.",
-    "items": [
-      {
-        "title": "Diploma in International Environmental Law and Governance — InforMEA",
-        "description": "InforMEA diploma credential in international environmental law and governance. It complements the individual convention- and treaty-focused courses by bringing the broader international legal and institutional framework into one credential.",
-        "file": "DAT_1_1_2_InforMEA Diploma on International Environmental Law and Governance.pdf"
       },
       {
         "title": "Effectiveness and Compliance — Certificate of Participation",
-        "description": "Certificate of participation in learning focused on effectiveness and compliance. The credential is listed using the wording visible in its filename; the specific programme provider and syllabus are not inferred.",
-        "file": "Effectiveness and Compliance_Certificate of Participation.pdf"
-      },
+        "description": "Certificate of participation in a programme on effectiveness and compliance. It is grouped here with international environmental law and agreement-implementation learning; the issuing organisation is not inferred from the filename.",
+        "file": "Effectiveness and Compliance_Certificate of Participation.pdf",
+        "path": "addition 1.2/Effectiveness and Compliance_Certificate of Participation.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "environmental-assessment",
+    "title": "Environmental Assessment & Management",
+    "short": "Environmental impact assessment and management",
+    "intro": "Training focused on environmental impact assessment, a core process for identifying and evaluating the potential environmental effects of proposed projects and activities.",
+    "folder": "addition 1.2",
+    "items": [
       {
         "title": "Environmental Impact Assessment — Certificate of Completion",
-        "description": "Completed training in Environmental Impact Assessment (EIA), a core environmental management process for identifying and evaluating the potential environmental effects of proposed projects and activities.",
-        "file": "Environmental Impact Assessment_Certificate of completion.pdf"
-      },
-      {
-        "title": "IHR — Certificate",
-        "description": "Additional certificate retained under its original IHR filename. The full programme title and awarding organisation are not expanded here because they cannot be reliably established from the filename alone.",
-        "file": "IHR_Certificate.pdf"
-      },
-      {
-        "title": "ISRO — Certificate",
-        "description": "Additional certificate issued under the ISRO filename. The specific course or programme title is not inferred from the filename alone.",
-        "file": "ISRO.pdf"
+        "description": "Completed training in Environmental Impact Assessment (EIA), the structured process used to identify, predict and evaluate the potential environmental effects of proposed projects before decisions are made.",
+        "file": "Environmental Impact Assessment_Certificate of completion.pdf",
+        "path": "addition 1.2/Environmental Impact Assessment_Certificate of completion.pdf"
       }
     ]
   }
