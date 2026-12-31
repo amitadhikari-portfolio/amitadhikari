@@ -425,4 +425,34 @@ window.CERTIFICATE_CATEGORIES = [
       }
     ]
   }
+,
+  {
+    "slug": "additional-credentials-2",
+    "title": "Additional Environmental & Technical Credentials",
+    "short": "Additional environmental and technical credentials",
+    "folder": "addition 1.2",
+    "intro": "Additional credentials recently organised in the repository. Entries retain conservative descriptions where the original programme details are not explicit in the file name.",
+    "items": [
+      {
+        "title": "Effectiveness and Compliance — Certificate of Participation",
+        "description": "Certificate of participation in learning focused on effectiveness and compliance. The credential is listed using the wording visible in its filename; the specific programme provider and syllabus are not inferred.",
+        "file": "Effectiveness and Compliance_Certificate of Participation.pdf"
+      },
+      {
+        "title": "Environmental Impact Assessment — Certificate of Completion",
+        "description": "Completed training in Environmental Impact Assessment (EIA), a core environmental management process for identifying and evaluating the potential environmental effects of proposed projects and activities.",
+        "file": "Environmental Impact Assessment_Certificate of completion.pdf"
+      },
+      {
+        "title": "IHR — Certificate",
+        "description": "Additional certificate retained under its original IHR filename. The full programme title and awarding organisation are not expanded here because they cannot be reliably established from the filename alone.",
+        "file": "IHR_Certificate.pdf"
+      },
+      {
+        "title": "ISRO — Certificate",
+        "description": "Additional certificate issued under the ISRO filename. The specific course or programme title is not inferred from the filename alone.",
+        "file": "ISRO.pdf"
+      }
+    ]
+  }
 ];
