@@ -434,6 +434,11 @@ window.CERTIFICATE_CATEGORIES = [
     "intro": "Additional credentials recently organised in the repository. Entries retain conservative descriptions where the original programme details are not explicit in the file name.",
     "items": [
       {
+        "title": "Diploma in International Environmental Law and Governance — InforMEA",
+        "description": "InforMEA diploma credential in international environmental law and governance. It complements the individual convention- and treaty-focused courses by bringing the broader international legal and institutional framework into one credential.",
+        "file": "DAT_1_1_2_InforMEA Diploma on International Environmental Law and Governance.pdf"
+      },
+      {
         "title": "Effectiveness and Compliance — Certificate of Participation",
         "description": "Certificate of participation in learning focused on effectiveness and compliance. The credential is listed using the wording visible in its filename; the specific programme provider and syllabus are not inferred.",
         "file": "Effectiveness and Compliance_Certificate of Participation.pdf"
